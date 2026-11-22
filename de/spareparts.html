@@ -86,12 +86,12 @@
 
 				<div class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-6 pb-4">
 					<p class="max-w-2xl mx-auto text-center text-gray-400 text-sm leading-relaxed mb-6">Original-Ersatzteile f&#252;r den Sawor CompactBeam, gegliedert nach Baugruppe.</p>
-					<p class="text-center text-white text-base md:text-lg font-semibold mb-6">Ersatzteile sind ab dem 14. November 2026 erhältlich.</p>
+					<p class="max-w-2xl mx-auto text-center text-white text-base md:text-lg font-semibold mb-6">Um ein Ersatzteil zu bestellen, schreiben Sie uns eine E-Mail an <a href="mailto:info@sawor.ch" class="underline">info@sawor.ch</a> mit der Teilenummer und der Seriennummer Ihres CompactBeam.</p>
 
 					<div class="max-w-md mx-auto flex flex-col items-center gap-4">
 						<div class="relative w-full">
 							<i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-sm"></i>
-							<input id="parts-search" type="text" placeholder="Suche nach Name oder Teilenummer (z. B. CB-014, LED, Riemen)" class="w-full bg-zinc-900 border border-zinc-800 rounded-md py-2 pl-9 pr-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-zinc-600" />
+							<input id="parts-search" type="text" placeholder="Suche nach Name oder Teilenummer (z. B. CB-115, LED, Riemen)" class="w-full bg-zinc-900 border border-zinc-800 rounded-md py-2 pl-9 pr-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-zinc-600" />
 						</div>
 						<a href="../documents/Sawor-CompactBeam-Spare-Parts-Catalogue.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-zinc-900 border border-zinc-800 text-gray-300 px-4 py-2 rounded text-xs tracking-wider uppercase no-underline hover:bg-zinc-800 hover:text-white transition-colors">
 							<i class="fas fa-file-pdf"></i> Gesamtkatalog herunterladen (PDF) &mdash; Passendes Teil finden
@@ -119,77 +119,71 @@
 					{
 						category: "Motoren",
 						items: [
-							{ name: "Rad-Schrittmotor", partNo: "CB-001", compat: "Gobo- und Farbrad", price: 12 },
-							{ name: "Prisma-Schrittmotor", partNo: "CB-002", compat: "Rotierende Prismeneinheit", price: 9 },
-							{ name: "Tilt-Schrittmotor", partNo: "CB-003", compat: "Tilt-Antriebseinheit", price: 19 },
-							{ name: "Pan-Schrittmotor", partNo: "CB-004", compat: "Pan-Antriebseinheit", price: 25 },
-							{ name: "LED-Modul-L&#252;fter", partNo: "CB-005", compat: "LED-Modul-K&#252;hlung", price: 9 },
-							{ name: "Netzteil-L&#252;fter", partNo: "CB-006", compat: "Netzteil-K&#252;hlung", price: 7 }
+							{ name: "Rad-Schrittmotor", partNo: "CB-101", compat: "Goborad, Farbrad, Regenbogen-Effekt", price: 12 },
+							{ name: "Prisma-Schrittmotor (HJ 35/25-20-20A)", partNo: "CB-102", compat: "Rotierende Prismeneinheit", price: 9 },
+							{ name: "Tilt-Schrittmotor (HJ 42/28-12-18A)", partNo: "CB-103", compat: "Tilt-Antriebseinheit", price: 19 },
+							{ name: "Pan-Schrittmotor (HJ 42/33-12-20A)", partNo: "CB-104", compat: "Pan-Antriebseinheit", price: 25 },
+							{ name: "LED-Modul-Lüfter 6015, 12 V", partNo: "CB-105", compat: "LED-Modul-Kühlung", price: 9 },
+							{ name: "Netzteil-Lüfter 4010S, 12 V", partNo: "CB-106", compat: "Netzteil-Kühlung", price: 7 }
 						]
 					},
 					{
 						category: "Optische Teile",
 						items: [
-							{ name: "Frontlinsen-Einheit", partNo: "CB-007", compat: "Kopfoptik / Lichtaustritt", price: 30 },
-							{ name: "Goborad", partNo: "CB-008", compat: "Gobo-Einheit", price: 15 },
-							{ name: "Goborad-Nabe", partNo: "CB-009", compat: "Goborad / Rad-Schrittmotor", price: 5 },
-							{ name: "Rotierendes Prisma", partNo: "CB-010", compat: "Prismeneinheit", price: 25 },
-							{ name: "Farbrad", partNo: "CB-011", compat: "Farbrad-Einheit", price: 15 },
-							{ name: "Farbrad-Nabe", partNo: "CB-012", compat: "Farbrad / Rad-Schrittmotor", price: 5 }
+							{ name: "Frontlinsen-Einheit", partNo: "CB-107", compat: "Kopfoptik / Lichtaustritt", price: 50 },
+							{ name: "Goborad", partNo: "CB-108", compat: "Gobo-Einheit", price: 15 },
+							{ name: "Rad-Nabe", partNo: "CB-109", compat: "Gobo- & Farbrad / Rad-Schrittmotor", price: 5 },
+							{ name: "Rotierendes Prisma", partNo: "CB-110", compat: "Prismeneinheit", price: 25 },
+							{ name: "Farbrad", partNo: "CB-111", compat: "Farbrad-Einheit", price: 15 },
+							{ name: "Regenbogen-Effekt", partNo: "CB-112", compat: "Regenbogen-Effekt-Einheit", price: 15 },
+							{ name: "Regenbogen-Effekt-Nabe", partNo: "CB-113", compat: "Regenbogen-Effekt / Regenbogen-Schrittmotor", price: 5 }
 						]
 					},
 					{
 						category: "Elektrische Teile",
 						items: [
-							{ name: "Netzteilplatine (PSU)", partNo: "CB-013", compat: "Hauptnetzteil / Sockeleinheit", price: 29 },
-							{ name: "65-W-LED-Modul", partNo: "CB-014", compat: "Lichtquelle / Kopfeinheit", price: 39 },
-							{ name: "Hauptplatine", partNo: "CB-015", compat: "Hauptelektronik / Sockeleinheit", price: 39 },
-							{ name: "DMX-In/Out-Steckereinheit", partNo: "CB-016", compat: "DMX-Ein-/Ausgang", price: 9 },
-							{ name: "PowerCon-kompatibler Stecker", partNo: "CB-017", compat: "Netzeingang", price: 8 },
-							{ name: "Netzschalter", partNo: "CB-018", compat: "Netzeingang", price: 5 },
-							{ name: "Sicherungshalter", partNo: "CB-019", compat: "Netzeingang", price: 4 },
-							{ name: "Netzsicherung &ndash; F3AL 250V", partNo: "CB-020", compat: "Netzeingang / Sicherungshalter", price: 2 },
-							{ name: "Tilt-Positionssensor", partNo: "CB-021", compat: "Tilt-Positionserfassung", price: 6 },
-							{ name: "Pan-Positionssensor", partNo: "CB-022", compat: "Pan-Positionserfassung", price: 6 },
-							{ name: "LED-Steuerkabel", partNo: "CB-023", compat: "Hauptplatine &#8594; LED-Treiber/-Modul", price: 5 },
-							{ name: "LED-L&#252;fterkabel", partNo: "CB-024", compat: "Hauptplatine &#8594; LED-L&#252;fter", price: 5 },
-							{ name: "Tilt-Positionssensor-Kabel", partNo: "CB-025", compat: "Tilt-Antriebseinheit", price: 5 },
-							{ name: "Pan-Motorkabel", partNo: "CB-026", compat: "Hauptplatine &#8594; Pan-Schrittmotor", price: 5 },
-							{ name: "Tilt-Motorkabel", partNo: "CB-027", compat: "Hauptplatine &#8594; Tilt-Schrittmotor", price: 5 },
-							{ name: "Goborad-Motorkabel", partNo: "CB-028", compat: "Hauptplatine &#8594; Goborad-Motor", price: 5 },
-							{ name: "Farbrad-Motorkabel", partNo: "CB-029", compat: "Hauptplatine &#8594; Farbrad-Motor", price: 5 },
-							{ name: "DMX-Ein-/Ausgangskabel", partNo: "CB-030", compat: "Hauptplatine &#8594; DMX-Ein-/Ausgangseinheit", price: 5 },
-							{ name: "LED-Stromkabel", partNo: "CB-031", compat: "Hauptplatine &#8594; LED-Modul", price: 5 },
-							{ name: "Prisma-Motorkabel", partNo: "CB-032", compat: "Hauptplatine &#8594; Prisma-Schrittmotor", price: 5 },
-							{ name: "Netzteil-zu-Hauptplatine-Kabel", partNo: "CB-033", compat: "Netzteil &#8594; Hauptplatine", price: 5 },
-							{ name: "Schutzleiter (PE)-Kabel", partNo: "CB-034", compat: "Netzeingang &#8594; Schutzleiteranschluss", price: 5 }
+							{ name: "Netzteilplatine (PSU)", partNo: "CB-114", compat: "Hauptnetzteil / Sockeleinheit", price: 40 },
+							{ name: "65-W-LED-Modul", partNo: "CB-115", compat: "Lichtquelle / Kopfeinheit", price: 45 },
+							{ name: "Hauptplatine", partNo: "CB-116", compat: "Hauptelektronik / Sockeleinheit", price: 40 },
+							{ name: "DMX-In/Out-Steckereinheit", partNo: "CB-117", compat: "DMX-Ein-/Ausgang", price: 9 },
+							{ name: "PowerCon-kompatibler Stecker", partNo: "CB-118", compat: "Netzeingang", price: 8 },
+							{ name: "Netzschalter", partNo: "CB-119", compat: "Netzeingang", price: 5 },
+							{ name: "Sicherungshalter", partNo: "CB-120", compat: "Netzeingang", price: 4 },
+							{ name: "Netzsicherung – F3AL 250 V", partNo: "CB-121", compat: "Netzeingang / Sicherungshalter", price: 2 },
+							{ name: "Tilt-Positionssensor", partNo: "CB-122", compat: "Tilt-Positionserfassung", price: 6 },
+							{ name: "Farbrad-Sensor", partNo: "CB-123", compat: "Farbrad-Positionserfassung", price: null },
+							{ name: "Goborad-Sensor", partNo: "CB-124", compat: "Goborad-Positionserfassung", price: null },
+							{ name: "Pan-Positionssensor", partNo: "CB-125", compat: "Pan-Positionserfassung", price: 6 },
+							{ name: "Pan-Motorkabel", partNo: "CB-126", compat: "Hauptplatine → Pan-Schrittmotor", price: 5 },
+							{ name: "Tilt-Motorkabel", partNo: "CB-127", compat: "Hauptplatine → Tilt-Schrittmotor", price: 5 },
+							{ name: "Goborad-Motorkabel", partNo: "CB-128", compat: "Hauptplatine → Goborad-Motor", price: 5 },
+							{ name: "Farbrad-Motorkabel", partNo: "CB-129", compat: "Hauptplatine → Farbrad-Motor", price: 5 },
+							{ name: "Regenbogenrad-Motorkabel", partNo: "CB-130", compat: "Hauptplatine → Regenbogenrad-Einheit", price: null },
+							{ name: "Goborad-Sensorkabel", partNo: "CB-131", compat: "Hauptplatine → Goborad-Einheit", price: null },
+							{ name: "Farbrad-Sensorkabel", partNo: "CB-132", compat: "Hauptplatine → Farbrad-Einheit", price: null },
+							{ name: "DMX-Ein-/Ausgangskabel", partNo: "CB-133", compat: "Hauptplatine → DMX-Ein-/Ausgangseinheit", price: 5 },
+							{ name: "Prisma-Motorkabel", partNo: "CB-134", compat: "Hauptplatine → Prisma-Schrittmotor", price: 5 },
+							{ name: "Netzteil-zu-Hauptplatine-Kabel", partNo: "CB-135", compat: "Netzteil → Hauptplatine", price: 5 },
+							{ name: "Schutzleiter (PE)-Kabel", partNo: "CB-136", compat: "Netzeingang → Schutzleiteranschluss", price: 5 }
 						]
 					},
 					{
 						category: "Mechanische Teile",
 						items: [
-							{ name: "Pan-Zahnriemen", partNo: "CB-035", compat: "Pan-Antriebseinheit", price: 5 },
-							{ name: "Tilt-Zahnriemen", partNo: "CB-036", compat: "Tilt-Antriebseinheit", price: 5 },
-							{ name: "Motor-Zahnriemenscheibe", partNo: "CB-037", compat: "Pan-/Tilt-Schrittmotor", price: 4 },
-							{ name: "Tilt-Lagerhalter", partNo: "CB-038", compat: "Tilt-Drehpunkteinheit", price: 6 },
-							{ name: "Tilt-Antriebsscheibe", partNo: "CB-039", compat: "Tilt-Antriebseinheit", price: 5 },
-							{ name: "Tilt-Lager", partNo: "CB-040", compat: "Tilt-Drehpunkteinheit", price: 5 },
-							{ name: "Sicherungsring (au&#223;en)", partNo: "CB-041", compat: "Tilt-/Pan-Drehpunkteinheit", price: 2 },
-							{ name: "Pan-Sockel", partNo: "CB-042", compat: "Pan-Drehpunkt / Sockel-Gabel-Verbindung", price: 25 }
+							{ name: "Pan-Zahnriemen 3M-228-5", partNo: "CB-137", compat: "Pan-Antriebseinheit", price: 5 },
+							{ name: "Tilt-Zahnriemen 3M-354-6", partNo: "CB-138", compat: "Tilt-Antriebseinheit", price: 5 },
+							{ name: "Motor-Zahnriemenscheibe", partNo: "CB-139", compat: "Pan-/Tilt-Schrittmotor", price: 4 }
 						]
 					},
 					{
-						category: "Geh&#228;useteile",
+						category: "Gehäuseteile",
 						items: [
-							{ name: "Kopfgeh&#228;useh&#228;lfte", partNo: "CB-043", compat: "Kopfgeh&#228;use", price: 9 },
-							{ name: "Gabelarm-Abdeckung", partNo: "CB-044", compat: "Gabeleinheit", price: 8 },
-							{ name: "Gabelarme", partNo: "CB-045", compat: "Gabeleinheit", price: 12 },
-							{ name: "Sockel-Frontabdeckung", partNo: "CB-046", compat: "Sockelgeh&#228;use &ndash; Vorne", price: 8 },
-							{ name: "Sockel-R&#252;ckabdeckung", partNo: "CB-047", compat: "Sockelgeh&#228;use &ndash; Hinten", price: 8 },
-							{ name: "Sockel-Hauptgeh&#228;use", partNo: "CB-048", compat: "Sockeleinheit", price: 15 },
-							{ name: "Kopf-Seitenabdeckung A", partNo: "CB-049", compat: "Kopfgeh&#228;use &ndash; Seite A", price: 8 },
-							{ name: "Kopf-Seitenabdeckung B", partNo: "CB-050", compat: "Kopfgeh&#228;use &ndash; Seite B", price: 8 },
-							{ name: "Kopfgeh&#228;use-Einsatz", partNo: "CB-051", compat: "Kopfeinheit", price: 10 }
+							{ name: "Kopfgehäusehälfte", partNo: "CB-140", compat: "Kopfgehäuse", price: 9 },
+							{ name: "Gabelarm-Abdeckung", partNo: "CB-141", compat: "Gabeleinheit", price: 8 },
+							{ name: "Sockel-Frontabdeckung", partNo: "CB-142", compat: "Sockelgehäuse – Vorne", price: 8 },
+							{ name: "Sockel-Rückabdeckung", partNo: "CB-143", compat: "Sockelgehäuse – Hinten", price: 8 },
+							{ name: "Sockel-Hauptgehäuse", partNo: "CB-144", compat: "Sockeleinheit", price: 15 },
+							{ name: "Seitengriff", partNo: "CB-145", compat: "Sockeleinheit", price: 10 }
 						]
 					}
 				];
@@ -198,6 +192,11 @@
 					var container = document.getElementById('parts-container');
 					var searchInput = document.getElementById('parts-search');
 					var emptyMsg = document.getElementById('parts-search-empty');
+
+					function orderLink(item) {
+						return 'mailto:info@sawor.ch?subject=' + encodeURIComponent('Ersatzteil-Bestellung ' + item.partNo + ' – ' + item.name) +
+							'&body=' + encodeURIComponent('Teilenummer: ' + item.partNo + '\nTeil: ' + item.name + '\nMenge: 1\nSeriennummer meines CompactBeam: \n\nName:\nLieferadresse:\n');
+					}
 
 					function cardHtml(item) {
 						var img = '../images/spareparts/' + item.partNo + '.jpg';
@@ -212,10 +211,12 @@
 									'<div class="text-gray-400 text-xs leading-snug">' + item.compat + '</div>' +
 								'</div>' +
 								'<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-zinc-800">' +
-									'<span class="text-white font-bold text-base">' + item.price + ' CHF</span>' +
-									'<span aria-disabled="true" class="bg-zinc-800 text-gray-400 text-xs font-bold uppercase tracking-wider whitespace-nowrap px-3 py-2 rounded cursor-not-allowed">' +
-										'Ab 14. Nov.' +
-									'</span>' +
+									(item.price === null
+										? '<span class="text-gray-400 text-xs">Preis auf Anfrage</span>'
+										: '<span class="text-white font-bold text-base">' + item.price + ' CHF</span>') +
+									'<a href="' + orderLink(item) + '" title="Per E-Mail bestellen" class="bg-white text-black text-xs font-bold uppercase tracking-wider whitespace-nowrap px-3 py-2 rounded no-underline hover:bg-gray-200 transition-colors flex items-center gap-1.5">' +
+										'<i class="fas fa-envelope"></i> Bestellen' +
+									'</a>' +
 								'</div>' +
 							'</div>';
 					}

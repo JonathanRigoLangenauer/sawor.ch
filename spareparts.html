@@ -86,12 +86,12 @@
 
 				<div class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-6 pb-4">
 					<p class="max-w-2xl mx-auto text-center text-gray-400 text-sm leading-relaxed mb-6">Genuine replacement parts for the Sawor CompactBeam, organized by assembly.</p>
-					<p class="text-center text-white text-base md:text-lg font-semibold mb-6">Spare parts will be available from 14 November 2026.</p>
+					<p class="max-w-2xl mx-auto text-center text-white text-base md:text-lg font-semibold mb-6">To order a spare part, email us at <a href="mailto:info@sawor.ch" class="underline">info@sawor.ch</a> with the part number and the serial number of your CompactBeam.</p>
 
 					<div class="max-w-md mx-auto flex flex-col items-center gap-4">
 						<div class="relative w-full">
 							<i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-sm"></i>
-							<input id="parts-search" type="text" placeholder="Search by name or part no. (e.g. CB-014, LED, belt)" class="w-full bg-zinc-900 border border-zinc-800 rounded-md py-2 pl-9 pr-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-zinc-600" />
+							<input id="parts-search" type="text" placeholder="Search by name or part no. (e.g. CB-115, LED, belt)" class="w-full bg-zinc-900 border border-zinc-800 rounded-md py-2 pl-9 pr-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-zinc-600" />
 						</div>
 						<a href="documents/Sawor-CompactBeam-Spare-Parts-Catalogue.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-zinc-900 border border-zinc-800 text-gray-300 px-4 py-2 rounded text-xs tracking-wider uppercase no-underline hover:bg-zinc-800 hover:text-white transition-colors">
 							<i class="fas fa-file-pdf"></i> Download Full Catalogue (PDF) &mdash; Find the Part You Need
@@ -119,77 +119,71 @@
 					{
 						category: "Motors",
 						items: [
-							{ name: "Wheel Stepper Motor", partNo: "CB-001", compat: "Gobo Wheel and Color Wheel", price: 12 },
-							{ name: "Prism Stepper Motor", partNo: "CB-002", compat: "Rotating Prism Assembly", price: 9 },
-							{ name: "Tilt Stepper Motor", partNo: "CB-003", compat: "Tilt Drive Assembly", price: 19 },
-							{ name: "Pan Stepper Motor", partNo: "CB-004", compat: "Pan Drive Assembly", price: 25 },
-							{ name: "LED Module Cooling Fan", partNo: "CB-005", compat: "LED Module Cooling", price: 9 },
-							{ name: "Power Supply Cooling Fan", partNo: "CB-006", compat: "Power Supply Cooling", price: 7 }
+							{ name: "Wheel Stepper Motor", partNo: "CB-101", compat: "Gobo Wheel, Color Wheel, Rainbow Effect", price: 12 },
+							{ name: "Prism Stepper Motor (HJ 35/25-20-20A)", partNo: "CB-102", compat: "Rotating Prism Assembly", price: 9 },
+							{ name: "Tilt Stepper Motor (HJ 42/28-12-18A)", partNo: "CB-103", compat: "Tilt Drive Assembly", price: 19 },
+							{ name: "Pan Stepper Motor (HJ 42/33-12-20A)", partNo: "CB-104", compat: "Pan Drive Assembly", price: 25 },
+							{ name: "LED Module Cooling Fan 6015, 12V", partNo: "CB-105", compat: "LED Module Cooling", price: 9 },
+							{ name: "Power Supply Cooling Fan 4010S, 12V", partNo: "CB-106", compat: "Power Supply Cooling", price: 7 }
 						]
 					},
 					{
 						category: "Optical Parts",
 						items: [
-							{ name: "Front Lens Assembly", partNo: "CB-007", compat: "Head Optics / Beam Output", price: 30 },
-							{ name: "Gobo Wheel", partNo: "CB-008", compat: "Gobo Assembly", price: 15 },
-							{ name: "Gobo Wheel Hub", partNo: "CB-009", compat: "Gobo Wheel / Wheel Stepper Motor", price: 5 },
-							{ name: "Rotating Prism", partNo: "CB-010", compat: "Prism Assembly", price: 25 },
-							{ name: "Color Wheel", partNo: "CB-011", compat: "Color Wheel Assembly", price: 15 },
-							{ name: "Color Wheel Hub", partNo: "CB-012", compat: "Color Wheel / Wheel Stepper Motor", price: 5 }
+							{ name: "Front Lens Assembly", partNo: "CB-107", compat: "Head Optics / Beam Output", price: 50 },
+							{ name: "Gobo Wheel", partNo: "CB-108", compat: "Gobo Assembly", price: 15 },
+							{ name: "Wheel Hub", partNo: "CB-109", compat: "Gobo & Color Wheel / Wheel Stepper Motor", price: 5 },
+							{ name: "Rotating Prism", partNo: "CB-110", compat: "Prism Assembly", price: 25 },
+							{ name: "Color Wheel", partNo: "CB-111", compat: "Color Wheel Assembly", price: 15 },
+							{ name: "Rainbow Effect", partNo: "CB-112", compat: "Rainbow Effect Assembly", price: 15 },
+							{ name: "Rainbow Effect Hub", partNo: "CB-113", compat: "Rainbow Effect / Rainbow Stepper Motor", price: 5 }
 						]
 					},
 					{
 						category: "Electrical Parts",
 						items: [
-							{ name: "Power Supply Board (PSU)", partNo: "CB-013", compat: "Main Power Supply / Base Assembly", price: 29 },
-							{ name: "65 W LED Module", partNo: "CB-014", compat: "Light Source / Head Assembly", price: 39 },
-							{ name: "Main Control Board", partNo: "CB-015", compat: "Main Electronics / Base Assembly", price: 39 },
-							{ name: "DMX Input/Output Connector Assembly", partNo: "CB-016", compat: "DMX Input / Output", price: 9 },
-							{ name: "PowerCon Compatible Connector", partNo: "CB-017", compat: "Mains Power Input", price: 8 },
-							{ name: "Power Switch", partNo: "CB-018", compat: "Mains Power Input", price: 5 },
-							{ name: "Fuse Holder", partNo: "CB-019", compat: "Mains Power Input", price: 4 },
-							{ name: "Mains Fuse – F3AL 250V", partNo: "CB-020", compat: "Mains Power Input / Fuse Holder", price: 2 },
-							{ name: "Tilt Position Sensor", partNo: "CB-021", compat: "Tilt Position Detection", price: 6 },
-							{ name: "Pan Position Sensor", partNo: "CB-022", compat: "Pan Position Detection", price: 6 },
-							{ name: "LED Control Cable", partNo: "CB-023", compat: "Main Control Board → LED Driver/Module", price: 5 },
-							{ name: "LED Cooling Fan Cable", partNo: "CB-024", compat: "Main Control Board → LED Cooling Fan", price: 5 },
-							{ name: "Tilt Position Sensor Cable", partNo: "CB-025", compat: "Tilt Drive Assembly", price: 5 },
-							{ name: "Pan Motor Cable", partNo: "CB-026", compat: "Main Control Board → Pan Stepper Motor", price: 5 },
-							{ name: "Tilt Motor Cable", partNo: "CB-027", compat: "Main Control Board → Tilt Stepper Motor", price: 5 },
-							{ name: "Gobo Wheel Motor Cable", partNo: "CB-028", compat: "Main Control Board → Gobo Wheel Motor", price: 5 },
-							{ name: "Color Wheel Motor Cable", partNo: "CB-029", compat: "Main Control Board → Color Wheel Motor", price: 5 },
-							{ name: "DMX I/O Cable", partNo: "CB-030", compat: "Main Control Board → DMX I/O Assembly", price: 5 },
-							{ name: "LED Power Cable", partNo: "CB-031", compat: "Main Control → LED Module", price: 5 },
-							{ name: "Prism Motor Cable", partNo: "CB-032", compat: "Main Control Board → Prism Stepper Motor", price: 5 },
-							{ name: "PSU-to-Control Board Cable", partNo: "CB-033", compat: "Power Supply → Main Control Board", price: 5 },
-							{ name: "Protective Earth (PE) Cable", partNo: "CB-034", compat: "Mains Input → Protective Earth Connection", price: 5 }
+							{ name: "Power Supply Board (PSU)", partNo: "CB-114", compat: "Main Power Supply / Base Assembly", price: 40 },
+							{ name: "65W LED Module", partNo: "CB-115", compat: "Light Source / Head Assembly", price: 45 },
+							{ name: "Main Control Board", partNo: "CB-116", compat: "Main Electronics / Base Assembly", price: 40 },
+							{ name: "DMX Input/Output Connector Assembly", partNo: "CB-117", compat: "DMX Input / Output", price: 9 },
+							{ name: "PowerCon Compatible Connector", partNo: "CB-118", compat: "Mains Power Input", price: 8 },
+							{ name: "Power Switch", partNo: "CB-119", compat: "Mains Power Input", price: 5 },
+							{ name: "Fuse Holder", partNo: "CB-120", compat: "Mains Power Input", price: 4 },
+							{ name: "Mains Fuse – F3AL 250 V", partNo: "CB-121", compat: "Mains Power Input / Fuse Holder", price: 2 },
+							{ name: "Tilt Position Sensor", partNo: "CB-122", compat: "Tilt Position Detection", price: 6 },
+							{ name: "Color Wheel Sensor", partNo: "CB-123", compat: "Color Wheel Position Detection", price: null },
+							{ name: "Gobo Wheel Sensor", partNo: "CB-124", compat: "Gobo Wheel Position Detection", price: null },
+							{ name: "Pan Position Sensor", partNo: "CB-125", compat: "Pan Position Detection", price: 6 },
+							{ name: "Pan Motor Cable", partNo: "CB-126", compat: "Main Control Board → Pan Stepper Motor", price: 5 },
+							{ name: "Tilt Motor Cable", partNo: "CB-127", compat: "Main Control Board → Tilt Stepper Motor", price: 5 },
+							{ name: "Gobo Wheel Motor Cable", partNo: "CB-128", compat: "Main Control Board → Gobo Wheel Motor", price: 5 },
+							{ name: "Color Wheel Motor Cable", partNo: "CB-129", compat: "Main Control Board → Color Wheel Motor", price: 5 },
+							{ name: "Rainbow Wheel Motor Cable", partNo: "CB-130", compat: "Main Control Board → Rainbow Wheel Assembly", price: null },
+							{ name: "Gobo Wheel Sensor Cable", partNo: "CB-131", compat: "Main Control Board → Gobo Wheel Assembly", price: null },
+							{ name: "Color Wheel Sensor Cable", partNo: "CB-132", compat: "Main Control Board → Color Wheel Assembly", price: null },
+							{ name: "DMX I/O Cable", partNo: "CB-133", compat: "Main Control Board → DMX I/O Assembly", price: 5 },
+							{ name: "Prism Motor Cable", partNo: "CB-134", compat: "Main Control Board → Prism Stepper Motor", price: 5 },
+							{ name: "PSU-to-Control Board Cable", partNo: "CB-135", compat: "Power Supply → Main Control Board", price: 5 },
+							{ name: "Protective Earth (PE) Cable", partNo: "CB-136", compat: "Mains Input → Protective Earth Connection", price: 5 }
 						]
 					},
 					{
 						category: "Mechanical Parts",
 						items: [
-							{ name: "Pan Timing Belt", partNo: "CB-035", compat: "Pan Drive Assembly", price: 5 },
-							{ name: "Tilt Timing Belt", partNo: "CB-036", compat: "Tilt Drive Assembly", price: 5 },
-							{ name: "Motor Timing Pulley", partNo: "CB-037", compat: "Pan / Tilt Stepper Motor", price: 4 },
-							{ name: "Tilt Bearing Holder", partNo: "CB-038", compat: "Tilt Pivot Assembly", price: 6 },
-							{ name: "Tilt Drive Pulley", partNo: "CB-039", compat: "Tilt Drive Assembly", price: 5 },
-							{ name: "Tilt Bearing", partNo: "CB-040", compat: "Tilt Pivot Assembly", price: 5 },
-							{ name: "External Circlip", partNo: "CB-041", compat: "Tilt / Pan Pivot Assembly", price: 2 },
-							{ name: "Pan Socket", partNo: "CB-042", compat: "Pan Pivot / Base-to-Yoke Assembly", price: 25 }
+							{ name: "Pan Timing Belt 3M-228-5", partNo: "CB-137", compat: "Pan Drive Assembly", price: 5 },
+							{ name: "Tilt Timing Belt 3M-354-6", partNo: "CB-138", compat: "Tilt Drive Assembly", price: 5 },
+							{ name: "Motor Timing Pulley", partNo: "CB-139", compat: "Pan / Tilt Stepper Motor", price: 4 }
 						]
 					},
 					{
 						category: "Housing Parts",
 						items: [
-							{ name: "Head Housing Half", partNo: "CB-043", compat: "Head Housing", price: 9 },
-							{ name: "Yoke Arm Cover", partNo: "CB-044", compat: "Yoke Assembly", price: 8 },
-							{ name: "Yoke Arms", partNo: "CB-045", compat: "Yoke Assembly", price: 12 },
-							{ name: "Base Front Cover", partNo: "CB-046", compat: "Base Housing – Front", price: 8 },
-							{ name: "Base Back Cover", partNo: "CB-047", compat: "Base Housing – Rear", price: 8 },
-							{ name: "Main Base Housing", partNo: "CB-048", compat: "Base Assembly", price: 15 },
-							{ name: "Head Side Cover A", partNo: "CB-049", compat: "Head Housing – Side A", price: 8 },
-							{ name: "Head Side Cover B", partNo: "CB-050", compat: "Head Housing – Side B", price: 8 },
-							{ name: "Head Housing Insert", partNo: "CB-051", compat: "Head Assembly", price: 10 }
+							{ name: "Head Housing Half", partNo: "CB-140", compat: "Head Housing", price: 9 },
+							{ name: "Yoke Arm Cover", partNo: "CB-141", compat: "Yoke Assembly", price: 8 },
+							{ name: "Base Front Cover", partNo: "CB-142", compat: "Base Housing – Front", price: 8 },
+							{ name: "Base Back Cover", partNo: "CB-143", compat: "Base Housing – Rear", price: 8 },
+							{ name: "Main Base Housing", partNo: "CB-144", compat: "Base Assembly", price: 15 },
+							{ name: "Side Handle", partNo: "CB-145", compat: "Base Assembly", price: 10 }
 						]
 					}
 				];
@@ -198,6 +192,11 @@
 					var container = document.getElementById('parts-container');
 					var searchInput = document.getElementById('parts-search');
 					var emptyMsg = document.getElementById('parts-search-empty');
+
+					function orderLink(item) {
+						return 'mailto:info@sawor.ch?subject=' + encodeURIComponent('Spare part order ' + item.partNo + ' – ' + item.name) +
+							'&body=' + encodeURIComponent('Part number: ' + item.partNo + '\nPart: ' + item.name + '\nQuantity: 1\nSerial number of my CompactBeam: \n\nName:\nShipping address:\n');
+					}
 
 					function cardHtml(item) {
 						var img = 'images/spareparts/' + item.partNo + '.jpg';
@@ -212,10 +211,12 @@
 									'<div class="text-gray-400 text-xs leading-snug">' + item.compat + '</div>' +
 								'</div>' +
 								'<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-zinc-800">' +
-									'<span class="text-white font-bold text-base">' + item.price + ' CHF</span>' +
-									'<span aria-disabled="true" class="bg-zinc-800 text-gray-400 text-xs font-bold uppercase tracking-wider whitespace-nowrap px-3 py-2 rounded cursor-not-allowed">' +
-										'From 14 Nov' +
-									'</span>' +
+									(item.price === null
+										? '<span class="text-gray-400 text-xs">Price on request</span>'
+										: '<span class="text-white font-bold text-base">' + item.price + ' CHF</span>') +
+									'<a href="' + orderLink(item) + '" title="Order by email" class="bg-white text-black text-xs font-bold uppercase tracking-wider whitespace-nowrap px-3 py-2 rounded no-underline hover:bg-gray-200 transition-colors flex items-center gap-1.5">' +
+										'<i class="fas fa-envelope"></i> Order' +
+									'</a>' +
 								'</div>' +
 							'</div>';
 					}
