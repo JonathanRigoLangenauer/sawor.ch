@@ -65,6 +65,8 @@ def common(html, page):
                r"\1../\2\3/", html, page, "asset paths")
 
     # Keep search engines away and drop every reference to the main site's URLs.
+    # The showcase has no sale page; link to the normal product page instead.
+    html = html.replace("winter-sale.html", "datasheet.html")
     html = re.sub(r'\s*<meta name="robots"[^>]*>', "", html)
     html = sub(r'(<meta charset="utf-8" />)',
                r'\1\n\t\t<meta name="robots" content="noindex, nofollow" />',
